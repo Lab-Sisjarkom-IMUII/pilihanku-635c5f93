@@ -1,0 +1,11 @@
+{
+  "name": "pilihanku",
+  "framework": "nextjs",
+  "language": "javascript",
+  "buildCommand": "npm install && npm run build",
+  "startCommand": "npm start",
+  "domain": "pilihanku",
+  "email": "a@gmail.com",
+  "secretKey": "imuii_50fa9456513bc8502765ce23dd8268352dd38a8a0b4b75e0a389d442e4bd5430",
+  "repoUrl": "https://github.com/Lab-Sisjarkom-IMUII/pilihanku-635c5f93.git"
+}
